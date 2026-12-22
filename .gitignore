@@ -1,0 +1,15 @@
+# ANSYS Workbench working files (the .wbpz archive is kept)
+*_files/
+*.wbpj
+*.wbjn
+*.lock
+*.log
+
+# SolidWorks temporary and backup files, Office lock files
+~$*
+*.bak
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
